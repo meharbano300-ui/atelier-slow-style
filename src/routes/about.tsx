@@ -133,40 +133,51 @@ function About() {
         </div>
       </section>
 
-      {/* === Testimonials / press === */}
-      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-14">
-        <div className="grid lg:grid-cols-3 gap-6">
-          {[
-            { q: "Vera is the quietest luxury in Europe, and easily the loudest.", a: "Vogue Italia" },
-            { q: "A century of restraint, finished by twelve hands.", a: "Financial Times" },
-            { q: "There is no atelier in Milan quite like this one.", a: "Le Figaro" },
-          ].map((t) => (
-            <blockquote key={t.a} className="border border-border p-8 bg-ivory">
-              <div className="flex gap-1 mb-4">
-                {Array.from({ length: 5 }).map((_, i) => <Star key={i} size={12} className="fill-gold text-gold" />)}
-              </div>
-              <p className="text-display text-2xl leading-snug italic">"{t.q}"</p>
-              <p className="text-eyebrow text-muted-foreground mt-5">— {t.a}</p>
-            </blockquote>
-          ))}
-        </div>
-      </section>
+      {/* === Call to action — light, framed, distinct from footer === */}
+      <section className="bg-ivory py-16">
+        <div className="max-w-[1100px] mx-auto px-6 lg:px-12">
+          <div className="relative bg-white border border-border px-8 md:px-16 py-14 md:py-16 text-center shadow-[0_30px_80px_-40px_rgba(0,0,0,0.25)]">
+            {/* gold corner accents */}
+            <span className="absolute top-0 left-0 w-12 h-px bg-gold" />
+            <span className="absolute top-0 left-0 w-px h-12 bg-gold" />
+            <span className="absolute top-0 right-0 w-12 h-px bg-gold" />
+            <span className="absolute top-0 right-0 w-px h-12 bg-gold" />
+            <span className="absolute bottom-0 left-0 w-12 h-px bg-gold" />
+            <span className="absolute bottom-0 left-0 w-px h-12 bg-gold" />
+            <span className="absolute bottom-0 right-0 w-12 h-px bg-gold" />
+            <span className="absolute bottom-0 right-0 w-px h-12 bg-gold" />
 
-      {/* === Call to action === */}
-      <section className="bg-ink text-ivory py-14">
-        <div className="max-w-[1100px] mx-auto px-6 lg:px-12 text-center">
-          <Globe2 size={42} className="text-gold mx-auto mb-6" strokeWidth={1} />
-          <h2 className="text-display text-5xl md:text-6xl mb-8">A house, not a brand.</h2>
-          <p className="text-ivory/75 max-w-2xl mx-auto mb-10 leading-relaxed">
-            We do not chase seasons. We restore them. Every Maison Vera piece carries a signed certificate, a lifetime atelier promise and a quiet invitation to slow down.
-          </p>
-          <div className="flex flex-wrap gap-3 justify-center">
-            <Link to="/categories" className="inline-flex items-center gap-3 px-7 py-4 bg-gold text-ink text-[0.72rem] font-medium tracking-[0.3em] uppercase hover:bg-ivory transition-all">
-              Discover Categories <ArrowRight size={14} />
-            </Link>
-            <Link to="/contact" className="inline-flex items-center gap-3 px-7 py-4 border border-ivory/40 text-ivory text-[0.72rem] font-medium tracking-[0.3em] uppercase hover:border-gold hover:text-gold transition-all">
-              Contact Concierge
-            </Link>
+            <p className="text-eyebrow text-gold mb-5 inline-flex items-center gap-3">
+              <span className="h-px w-10 bg-gold" /> Maison Vera <span className="h-px w-10 bg-gold" />
+            </p>
+            <Globe2 size={40} className="text-gold mx-auto mb-6" strokeWidth={1} />
+            <h2 className="text-display text-5xl md:text-6xl mb-6 text-ink">A house, not a brand.</h2>
+            <div className="w-16 h-px bg-gold mx-auto mb-6" />
+            <p className="text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
+              We do not chase seasons. We restore them. Every Maison Vera piece carries a signed certificate, a lifetime atelier promise and a quiet invitation to slow down.
+            </p>
+
+            <div className="grid sm:grid-cols-3 gap-4 max-w-2xl mx-auto mb-10 text-left">
+              {[
+                { Ic: Award, t: "Signed certificate" },
+                { Ic: Scissors, t: "Lifetime atelier care" },
+                { Ic: Sparkles, t: "One of one composition" },
+              ].map((f) => (
+                <div key={f.t} className="flex items-center gap-3 border border-border/70 px-4 py-3 bg-ivory">
+                  <f.Ic size={16} className="text-gold shrink-0" strokeWidth={1.4} />
+                  <p className="text-eyebrow text-ink text-[0.65rem]">{f.t}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap gap-3 justify-center">
+              <Link to="/categories" className="inline-flex items-center gap-3 px-7 py-4 bg-ink text-ivory text-[0.72rem] font-medium tracking-[0.3em] uppercase hover:bg-gold hover:text-ink transition-all">
+                Discover Categories <ArrowRight size={14} />
+              </Link>
+              <Link to="/contact" className="inline-flex items-center gap-3 px-7 py-4 border border-ink/40 text-ink text-[0.72rem] font-medium tracking-[0.3em] uppercase hover:border-gold hover:text-gold transition-all">
+                Contact Concierge
+              </Link>
+            </div>
           </div>
         </div>
       </section>
