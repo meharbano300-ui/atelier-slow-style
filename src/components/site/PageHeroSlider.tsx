@@ -116,16 +116,16 @@ export default function PageHeroSlider({
             {bgImages && (
               <div className="lg:col-span-5 relative h-[400px] hidden lg:block">
                 <div className="absolute top-0 left-0 w-[48%] h-[62%] overflow-hidden border border-gold/40 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] animate-float-soft">
-                  <img src={bgImages[0]} alt="" className="w-full h-full object-cover" />
+                  <img src={bgImages[0]} alt="" className="w-full h-full object-cover" style={{ objectPosition: "center 35%" }} />
                   <div className="absolute inset-0 bg-ink/20" />
                 </div>
                 <div className="absolute bottom-0 right-0 w-[52%] h-[55%] overflow-hidden border border-gold/40 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.7)] animate-float-soft" style={{ animationDelay: "1.5s" }}>
-                  <img src={bgImages[1] ?? bgImages[0]} alt="" className="w-full h-full object-cover" />
+                  <img src={bgImages[1] ?? bgImages[0]} alt="" className="w-full h-full object-cover" style={{ objectPosition: "center 30%" }} />
                   <div className="absolute inset-0 bg-ink/20" />
                 </div>
                 {bgImages[2] && (
                   <div className="absolute top-[34%] right-[6%] w-20 h-24 overflow-hidden border border-gold/60 shadow-2xl animate-float-soft" style={{ animationDelay: "2.8s" }}>
-                    <img src={bgImages[2]} alt="" className="w-full h-full object-cover" />
+                    <img src={bgImages[2]} alt="" className="w-full h-full object-cover" style={{ objectPosition: "center 30%" }} />
                   </div>
                 )}
                 {/* gold accent corners */}
