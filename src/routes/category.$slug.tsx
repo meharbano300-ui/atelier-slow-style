@@ -88,7 +88,9 @@ function CategoryPage() {
     let i = 0;
     while (out.length < needList) {
       const p = list[i % list.length];
-      out.push({ ...p, id: `${p.id}-c${Math.floor(i / list.length) + 1}` });
+      // rotate image through pool so duplicates show different art
+      const img = imagePool[(out.length) % imagePool.length];
+      out.push({ ...p, id: `${p.id}-c${Math.floor(i / list.length) + 1}-${i}`, image: img });
       i++;
     }
     return out.slice(0, needList);
