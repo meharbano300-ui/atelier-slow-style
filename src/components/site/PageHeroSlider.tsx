@@ -217,34 +217,56 @@ export default function PageHeroSlider({
   /* ============ SPOTLIGHT (Category) ============ */
   if (variant === "spotlight") {
     return (
-      <Shell tall>
+      <Shell>
         <div className="relative max-w-[1400px] mx-auto px-6 lg:px-12">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             <div key={`s-${k}`} className="lg:col-span-7 order-2 lg:order-1">
-              <p className="text-eyebrow text-gold mb-6 flex items-center gap-3"><span className="h-px w-12 bg-gold" />{s.tag}</p>
-              <h1 className="text-display text-4xl md:text-5xl lg:text-[4.75rem] leading-[0.95]">
+              <p className="text-eyebrow text-gold mb-5 flex items-center gap-3"><span className="h-px w-12 bg-gold" />{s.tag}</p>
+              <h1 className="text-display text-4xl md:text-5xl lg:text-[3.75rem] leading-[0.95]">
                 {s.titleTop} <em className="not-italic italic text-gold">{s.titleEm}</em>
                 {s.titleBot ? <> {s.titleBot}</> : null}
               </h1>
-              {s.copy && <p className="text-base text-ivory/75 max-w-lg leading-relaxed mt-6">{s.copy}</p>}
-              <div className="mt-8">
+              {s.copy && <p className="text-base text-ivory/75 max-w-lg leading-relaxed mt-5">{s.copy}</p>}
+              <div className="mt-7">
                 <Link to={(s.cta?.to ?? "/shop") as any} className="group inline-flex items-center gap-3 px-7 py-4 bg-gold text-ink text-[0.72rem] font-medium tracking-[0.3em] uppercase hover:bg-ivory transition-all">
                   {s.cta?.label ?? "Discover the Atelier"}<ArrowRight size={14} />
                 </Link>
               </div>
             </div>
-            <div className="lg:col-span-5 relative order-1 lg:order-2 flex items-center justify-center min-h-[360px] lg:min-h-[480px]">
+            <div className="lg:col-span-5 relative order-1 lg:order-2 flex items-center justify-center min-h-[300px] lg:min-h-[380px]">
               <span className="absolute top-4 right-4 w-16 h-px bg-gold/70" />
               <span className="absolute top-4 right-4 w-px h-16 bg-gold/70" />
+              {/* Ambient prop accents around the spotlight piece */}
+              {bgImages && bgImages[0] && (
+                <div className="absolute top-2 left-0 w-24 h-28 overflow-hidden border border-gold/40 shadow-xl animate-float-soft hidden md:block">
+                  <img src={bgImages[0]} alt="" className="w-full h-full object-cover opacity-90" />
+                  <div className="absolute inset-0 bg-ink/30" />
+                </div>
+              )}
+              {bgImages && bgImages[1] && (
+                <div className="absolute bottom-2 left-6 w-20 h-24 overflow-hidden border border-gold/40 shadow-xl animate-float-soft hidden md:block" style={{ animationDelay: "1.4s" }}>
+                  <img src={bgImages[1]} alt="" className="w-full h-full object-cover opacity-90" />
+                  <div className="absolute inset-0 bg-ink/30" />
+                </div>
+              )}
+              {bgImages && bgImages[2] && (
+                <div className="absolute top-6 right-0 w-16 h-20 overflow-hidden border border-gold/50 shadow-xl animate-float-soft hidden md:block" style={{ animationDelay: "2.2s" }}>
+                  <img src={bgImages[2]} alt="" className="w-full h-full object-cover opacity-90" />
+                  <div className="absolute inset-0 bg-ink/30" />
+                </div>
+              )}
+              {/* Decorative gold sparkles */}
+              <Sparkles size={14} className="absolute top-10 right-10 text-gold/70 animate-pulse" />
+              <Sparkles size={10} className="absolute bottom-12 left-1/3 text-gold/60 animate-pulse" style={{ animationDelay: "1.2s" }} />
               {s.image && (
                 <div key={`si-${k}`} className="relative w-full h-full flex items-center justify-center">
-                  <span className="absolute bottom-10 left-1/2 -translate-x-1/2 w-3/4 h-10 bg-gold/30 blur-2xl rounded-full" />
-                  <img src={s.image} alt="" className="relative z-10 max-h-[440px] w-auto object-contain drop-shadow-[0_40px_60px_rgba(0,0,0,0.6)] animate-float-soft" />
+                  <span className="absolute bottom-8 left-1/2 -translate-x-1/2 w-3/4 h-10 bg-gold/30 blur-2xl rounded-full" />
+                  <img src={s.image} alt="" className="relative z-10 max-h-[360px] w-auto object-contain drop-shadow-[0_40px_60px_rgba(0,0,0,0.6)] animate-float-soft" />
                 </div>
               )}
             </div>
           </div>
-          {slides.length > 1 && <Dots count={slides.length} idx={idx} go={go} className="mt-10" />}
+          {slides.length > 1 && <Dots count={slides.length} idx={idx} go={go} className="mt-8" />}
         </div>
       </Shell>
     );
