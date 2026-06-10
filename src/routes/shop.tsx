@@ -1,6 +1,6 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
-import { ChevronDown, Filter, LayoutGrid, SlidersHorizontal, Sparkles, X, Scissors, Gem, Award } from "lucide-react";
+import { ChevronDown, Filter, LayoutGrid, SlidersHorizontal, Sparkles, X, Scissors, Gem, Award, ArrowLeft, ArrowRight } from "lucide-react";
 import ProductCard from "@/components/site/ProductCard";
 import { categories, colors, products } from "@/lib/products";
 import { z } from "zod";
