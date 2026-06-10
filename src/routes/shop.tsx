@@ -203,9 +203,10 @@ function Shop() {
                 <button
                   onClick={() => setPage((p) => Math.max(1, p - 1))}
                   disabled={page === 1}
-                  className="px-5 py-3 border border-border text-eyebrow text-sm hover:border-gold hover:text-gold transition-all disabled:opacity-30 disabled:cursor-not-allowed"
+                  aria-label="Previous page"
+                  className="w-11 h-11 flex items-center justify-center border border-border hover:border-gold hover:text-gold transition-all disabled:opacity-30 disabled:cursor-not-allowed"
                 >
-                  Previous
+                  <ArrowLeft size={16} />
                 </button>
                 {Array.from({ length: totalPages }).map((_, i) => (
                   <button
@@ -221,9 +222,10 @@ function Shop() {
                 <button
                   onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
                   disabled={page === totalPages}
-                  className="px-5 py-3 border border-border text-eyebrow text-sm hover:border-gold hover:text-gold transition-all disabled:opacity-30 disabled:cursor-not-allowed"
+                  aria-label="Next page"
+                  className="w-11 h-11 flex items-center justify-center border border-border hover:border-gold hover:text-gold transition-all disabled:opacity-30 disabled:cursor-not-allowed"
                 >
-                  Next
+                  <ArrowRight size={16} />
                 </button>
               </div>
             )}
