@@ -390,10 +390,10 @@ function Home() {
               <button
                 onClick={() => setProductPage(p => Math.max(1, p - 1))}
                 disabled={productPage === 1}
-                className="px-6 py-3 border border-border text-eyebrow text-sm hover:border-gold hover:text-gold transition-all disabled:opacity-30"
-                style={{ fontFamily: "var(--font-sans)" }}
+                aria-label="Previous page"
+                className="w-11 h-11 flex items-center justify-center border border-border hover:border-gold hover:text-gold transition-all disabled:opacity-30"
               >
-                Previous
+                <ArrowLeft size={16} />
               </button>
               {Array.from({ length: totalProductPages }).map((_, i) => (
                 <button
@@ -412,10 +412,10 @@ function Home() {
               <button
                 onClick={() => setProductPage(p => Math.min(totalProductPages, p + 1))}
                 disabled={productPage === totalProductPages}
-                className="px-6 py-3 border border-border text-eyebrow text-sm hover:border-gold hover:text-gold transition-all disabled:opacity-30"
-                style={{ fontFamily: "var(--font-sans)" }}
+                aria-label="Next page"
+                className="w-11 h-11 flex items-center justify-center border border-border hover:border-gold hover:text-gold transition-all disabled:opacity-30"
               >
-                Next
+                <ArrowRight size={16} />
               </button>
             </div>
           )}
