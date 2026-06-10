@@ -291,10 +291,10 @@ function CategoryPage() {
               <button
                 onClick={() => setOtherPage((p) => Math.max(1, p - 1))}
                 disabled={otherPage === 1}
-                className="px-5 py-3 border border-border text-eyebrow text-sm hover:border-gold hover:text-gold transition-all disabled:opacity-30 disabled:cursor-not-allowed"
-                style={{ fontFamily: "var(--font-sans)" }}
+                aria-label="Previous page"
+                className="w-11 h-11 flex items-center justify-center border border-border hover:border-gold hover:text-gold transition-all disabled:opacity-30 disabled:cursor-not-allowed"
               >
-                Previous
+                <ArrowLeft size={16} />
               </button>
               {Array.from({ length: otherTotalPages }).map((_, i) => (
                 <button
@@ -311,10 +311,10 @@ function CategoryPage() {
               <button
                 onClick={() => setOtherPage((p) => Math.min(otherTotalPages, p + 1))}
                 disabled={otherPage === otherTotalPages}
-                className="px-5 py-3 border border-border text-eyebrow text-sm hover:border-gold hover:text-gold transition-all disabled:opacity-30 disabled:cursor-not-allowed"
-                style={{ fontFamily: "var(--font-sans)" }}
+                aria-label="Next page"
+                className="w-11 h-11 flex items-center justify-center border border-border hover:border-gold hover:text-gold transition-all disabled:opacity-30 disabled:cursor-not-allowed"
               >
-                Next
+                <ArrowRight size={16} />
               </button>
             </div>
           )}
