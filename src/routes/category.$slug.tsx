@@ -123,6 +123,7 @@ function CategoryPage() {
           { tag: `Atelier ${cat.name}`, titleTop: "The", titleEm: cat.name, titleBot: "edit.", copy: cat.description, image: sliderImages[cat.slug] ?? gown, cta: { to: "/shop", label: "View in Boutique" } },
           { tag: "Composed Slowly", titleTop: "One of one,", titleEm: "by hand.", copy: "Every piece in this atelier is signed by the master who composed it.", image: sliderImages[cat.slug] ?? gown, cta: { to: "/categories", label: "Explore Ateliers" } },
         ]}
+        bgImages={[p1, p2, p3, p4].filter(Boolean) as string[]}
       />
 
 
