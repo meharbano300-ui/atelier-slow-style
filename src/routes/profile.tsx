@@ -166,7 +166,7 @@ function Profile() {
   return (
     <div className="pt-20 bg-ivory">
       {/* ============ Hero ============ */}
-      <section className="bg-ink text-ivory py-20 relative overflow-hidden">
+      <section className="bg-ink text-ivory py-12 relative overflow-hidden">
         <Crown size={400} className="absolute -right-20 -bottom-20 text-gold/5" strokeWidth={0.4} />
         <div className="absolute inset-0 bg-gradient-to-br from-ink via-ink to-emerald/30" />
         <div className="max-w-[1400px] mx-auto px-6 lg:px-12 relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-8">
@@ -700,7 +700,7 @@ function SimilarProducts() {
   const slice = useMemo(() => products.slice(page * perPage, page * perPage + perPage), [page]);
 
   return (
-    <section className="bg-secondary/60 border-t border-border py-20">
+    <section className="bg-secondary/60 border-t border-border py-12">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
         <div className="flex items-end justify-between mb-10 flex-wrap gap-4">
           <div>
@@ -745,7 +745,7 @@ function Pane({ title, eyebrow, right, children }: { title: string; eyebrow: str
 
 function Empty({ icon: Ic, title, cta }: any) {
   return (
-    <div className="border border-dashed border-border py-24 flex flex-col items-center text-center">
+    <div className="border border-dashed border-border py-14 flex flex-col items-center text-center">
       <Ic size={32} className="text-muted-foreground mb-4" strokeWidth={1} />
       <p className="text-display text-3xl mb-6">{title}</p>
       {cta}

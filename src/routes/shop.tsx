@@ -183,7 +183,7 @@ function Shop() {
       </div>
 
       {/* Grid, 16 boxed images per page, paginated */}
-      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-16 lg:py-12">
         {filtered.length === 0 ? (
           <div className="text-center py-32">
             <Filter size={32} className="mx-auto text-muted-foreground mb-4" strokeWidth={1} />
@@ -232,7 +232,7 @@ function Shop() {
       </section>
 
       {/* Luxury Styling, editorial */}
-      <section className="bg-ink text-ivory py-20 lg:py-24 relative overflow-hidden">
+      <section className="bg-ink text-ivory py-12 lg:py-14 relative overflow-hidden">
         <div aria-hidden className="absolute -top-32 -left-24 w-[460px] h-[460px] rounded-full bg-gold/10 blur-[160px]" />
         <div aria-hidden className="absolute -bottom-40 -right-20 w-[420px] h-[420px] rounded-full bg-gold/10 blur-[180px]" />
         <div className="relative max-w-[1400px] mx-auto px-6 lg:px-12">

@@ -106,7 +106,7 @@ export default function HeroSlider({ slides = defaultSlides }: Props) {
 
         {/* ============ LEFT, emerald panel with sequential left→right text ============ */}
         <div
-          className="relative flex flex-col justify-center px-6 lg:px-16 py-16 lg:py-20 z-10 overflow-hidden bg-ink"
+          className="relative flex flex-col justify-center px-6 lg:px-16 py-16 lg:py-12 z-10 overflow-hidden bg-ink"
         >
           {/* subtle gold glow, footer-matched */}
           <div aria-hidden className="absolute -top-32 -left-24 w-[420px] h-[420px] rounded-full bg-gold/10 blur-[120px]" />

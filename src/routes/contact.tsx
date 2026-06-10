@@ -81,7 +81,7 @@ function Contact() {
       />
 
       {/* ============ FORM SECTION, equal heights, left form, right styled image ============ */}
-      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-24">
+      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-14">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-stretch">
           {/* LEFT, Form */}
           <div className="bg-ivory border border-border p-8 lg:p-12 flex flex-col h-full relative">
@@ -183,7 +183,7 @@ function Contact() {
       </section>
 
       {/* ============ VISIT THE MAISON, 4 + 4 clickable, with pagination ============ */}
-      <section className="bg-ink text-ivory py-24">
+      <section className="bg-ink text-ivory py-14">
         <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
           <p className="text-eyebrow text-gold mb-4 text-center">Our boutiques</p>
           <h2 className="text-display text-5xl md:text-6xl text-center mb-14">Visit the Maison.</h2>

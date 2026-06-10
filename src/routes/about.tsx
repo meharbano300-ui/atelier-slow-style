@@ -38,7 +38,7 @@ function About() {
       />
 
       {/* === STORY with image === */}
-      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-24 grid lg:grid-cols-12 gap-12 items-center">
+      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-14 grid lg:grid-cols-12 gap-12 items-center">
         <div className="lg:col-span-5 relative">
           <div className="relative overflow-hidden border border-border aspect-[4/5]">
             <img src={story} alt="Our story" className="w-full h-full object-cover" />
@@ -66,7 +66,7 @@ function About() {
       </section>
 
       {/* === Pillars === */}
-      <section className="bg-ink text-ivory py-24">
+      <section className="bg-ink text-ivory py-14">
         <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
           <p className="text-eyebrow text-gold mb-4 text-center">Our promise</p>
           <h2 className="text-display text-5xl md:text-6xl text-center mb-14">Three pillars, one signature.</h2>
@@ -92,7 +92,7 @@ function About() {
       </section>
 
       {/* === Ateliers === */}
-      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-24">
+      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-14">
         <p className="text-eyebrow text-gold mb-4">Our ateliers</p>
         <h2 className="text-display text-5xl md:text-6xl mb-12 max-w-2xl">Three cities, one signature.</h2>
         <div className="grid md:grid-cols-3 gap-6">
@@ -116,7 +116,7 @@ function About() {
       </section>
 
       {/* === Similar / signature products === */}
-      <section className="bg-secondary/40 py-24">
+      <section className="bg-secondary/40 py-14">
         <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
           <div className="flex flex-wrap items-end justify-between gap-6 mb-12">
             <div>
@@ -134,7 +134,7 @@ function About() {
       </section>
 
       {/* === Testimonials / press === */}
-      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-24">
+      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-14">
         <div className="grid lg:grid-cols-3 gap-6">
           {[
             { q: "Vera is the quietest luxury in Europe, and easily the loudest.", a: "Vogue Italia" },
@@ -153,7 +153,7 @@ function About() {
       </section>
 
       {/* === Call to action === */}
-      <section className="bg-ink text-ivory py-24">
+      <section className="bg-ink text-ivory py-14">
         <div className="max-w-[1100px] mx-auto px-6 lg:px-12 text-center">
           <Globe2 size={42} className="text-gold mx-auto mb-6" strokeWidth={1} />
           <h2 className="text-display text-5xl md:text-6xl mb-8">A house, not a brand.</h2>

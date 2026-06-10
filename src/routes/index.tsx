@@ -124,7 +124,7 @@ function Home() {
       </section>
 
       {/* ===== Atelier moments ===== */}
-      <section className="relative bg-[#f7f1e6] py-14 lg:py-20 overflow-hidden">
+      <section className="relative bg-[#f7f1e6] py-14 lg:py-12 overflow-hidden">
         <svg aria-hidden className="absolute -top-20 -left-20 w-[420px] h-[420px] text-gold/20" viewBox="0 0 200 200">
           <circle cx="100" cy="100" r="98" fill="none" stroke="currentColor" strokeWidth="0.4" />
           <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" strokeWidth="0.4" />
@@ -352,7 +352,7 @@ function Home() {
       </section>
 
       {/* ===== New & Notable, with pagination ===== */}
-      <section className="bg-secondary/40 py-14 lg:py-20 overflow-hidden">
+      <section className="bg-secondary/40 py-14 lg:py-12 overflow-hidden">
         <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
           <div className="text-center mb-16 overflow-hidden" ref={newNotable.ref}>
             <p
@@ -423,7 +423,7 @@ function Home() {
       </section>
 
       {/* ===== The Maison ===== */}
-      <section className="relative max-w-[1400px] mx-auto px-6 lg:px-12 py-14 lg:py-20">
+      <section className="relative max-w-[1400px] mx-auto px-6 lg:px-12 py-14 lg:py-12">
         <svg aria-hidden className="absolute top-10 right-10 w-40 h-40 text-gold/20" viewBox="0 0 100 100">
           <circle cx="50" cy="50" r="49" fill="none" stroke="currentColor" strokeWidth="0.3" />
           <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" strokeWidth="0.3" />
@@ -475,7 +475,7 @@ function Home() {
       </section>
 
       {/* ===== Editor's Edit, 8 products ===== */}
-      <section className="bg-ink text-ivory py-14 lg:py-20 overflow-hidden">
+      <section className="bg-ink text-ivory py-14 lg:py-12 overflow-hidden">
         <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
             <div>
@@ -531,7 +531,7 @@ function Home() {
       </section>
 
       {/* ===== Pillars ===== */}
-      <section className="bg-[#f7f1e6] py-14 lg:py-20 relative overflow-hidden">
+      <section className="bg-[#f7f1e6] py-14 lg:py-12 relative overflow-hidden">
         <svg aria-hidden className="absolute -top-10 -right-10 w-80 h-80 text-gold/20" viewBox="0 0 100 100">
           <circle cx="50" cy="50" r="49" fill="none" stroke="currentColor" strokeWidth="0.3" />
         </svg>
@@ -562,7 +562,7 @@ function Home() {
       </section>
 
       {/* ===== Testimonials ===== */}
-      <section className="bg-secondary/40 py-14 lg:py-20 overflow-hidden">
+      <section className="bg-secondary/40 py-14 lg:py-12 overflow-hidden">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-12">
           <div className="text-center mb-16">
             <p className="text-eyebrow text-gold mb-4" style={{ fontFamily: "var(--font-sans)" }}>Whispered Praise</p>

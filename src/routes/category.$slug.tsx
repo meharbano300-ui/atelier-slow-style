@@ -165,7 +165,7 @@ function CategoryPage() {
         </div>
 
         {list.length === 0 ? (
-          <div className="py-24 text-center text-muted-foreground">No pieces yet in this atelier.</div>
+          <div className="py-14 text-center text-muted-foreground">No pieces yet in this atelier.</div>
         ) : view === "grid" ? (
           <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
             {paged.map((p, i) => (
@@ -239,7 +239,7 @@ function CategoryPage() {
       </section>
 
       {/* Others, single selected image improved with ecommerce context */}
-      <section className="bg-secondary/40 py-20">
+      <section className="bg-secondary/40 py-12">
         <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
           <p className="text-eyebrow text-gold mb-2" style={{ fontFamily: "var(--font-sans)" }}>Continue your journey</p>
           <h2 className="text-display text-4xl mb-10" style={{ fontFamily: "var(--font-display)" }}>Other ateliers of the Maison.</h2>
