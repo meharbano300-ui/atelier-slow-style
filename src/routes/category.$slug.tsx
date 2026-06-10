@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowRight, ChevronRight, SlidersHorizontal, Grid3X3, LayoutList } from "lucide-react";
+import { ArrowRight, ArrowLeft, ChevronRight, SlidersHorizontal, Grid3X3, LayoutList } from "lucide-react";
 import ProductCard from "@/components/site/ProductCard";
 import { categoryList, getCategory, products } from "@/lib/products";
 import PageHeroSlider from "@/components/site/PageHeroSlider";
@@ -8,6 +8,16 @@ import gown from "@/assets/lux-gown.png";
 import heels from "@/assets/lux-heels.png";
 import watch from "@/assets/lux-watch.png";
 import perfume from "@/assets/lux-perfume.png";
+import p1 from "@/assets/product-1.jpg";
+import p2 from "@/assets/product-2.jpg";
+import p3 from "@/assets/product-3.jpg";
+import p4 from "@/assets/product-4.jpg";
+import p5 from "@/assets/product-5.jpg";
+import p6 from "@/assets/product-6.jpg";
+import p7 from "@/assets/product-7.jpg";
+import p8 from "@/assets/product-8.jpg";
+
+const imagePool = [p1, p2, p3, p4, p5, p6, p7, p8];
 
 const sliderImages: Record<string, string> = {
   women: gown,
