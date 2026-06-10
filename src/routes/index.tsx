@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Award, Gem, Scissors, Sparkles, Star, Truck, Quote, Eye } from "lucide-react";
+import { ArrowRight, ArrowLeft, Award, Gem, Scissors, Sparkles, Star, Truck, Quote, Eye } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import CinematicHero from "@/components/site/CinematicHero";
 import ProductCard from "@/components/site/ProductCard";
