@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Award, Gem, Globe2, Scissors, Sparkles, Star } from "lucide-react";
+import { ArrowRight, Award, Gem, Globe2, Scissors, Sparkles } from "lucide-react";
 import aboutHero from "@/assets/about-hero.jpg";
 import story from "@/assets/story.jpg";
 import h1 from "@/assets/hero-1.jpg";
