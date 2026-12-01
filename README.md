@@ -11,7 +11,7 @@ A modern, responsive web application designed and built for seamless performance
 
 - **Framework:** TanStack Start / React
 - **Language:** TypeScript
-- **Styling:** Tailwind CSS
+- **Styling:** Tailwind CSS / BootStrap
 
 ## 🚀 Getting Started
 
