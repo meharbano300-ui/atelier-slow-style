@@ -1,0 +1,23 @@
+# Atelier-Slow-sStyle
+A modern, responsive web application designed and built for seamless performance and an intuitive user experience.
+
+## ✨ Features
+
+- **Modern UI/UX:** Clean, responsive interface styled with Tailwind CSS.
+- **Type-Safe Architecture:** Built with TypeScript for reliability and maintainability.
+- **Fast Performance:** Powered by React and TanStack Start for smooth navigation and rendering.
+
+## 🛠️ Tech Stack
+
+- **Framework:** TanStack Start / React
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+
+## 🚀 Getting Started
+
+To run this project locally on your machine, follow these steps:
+
+1. **Clone the repository:**
+   ```sh
+   git clone <this-repository-url>
+   cd <repository-name>
