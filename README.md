@@ -19,5 +19,5 @@ To run this project locally on your machine, follow these steps:
 
 1. **Clone the repository:**
    ```sh
-   git clone <this-repository-url>
-   cd <repository-name>
+   git clone https://github.com/meharbano700-cmd/Public-Repo-atelier-slow-style
+   cd atelier-slow-style
