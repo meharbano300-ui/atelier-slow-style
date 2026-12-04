@@ -6,6 +6,7 @@ A modern, responsive web application designed and built for seamless performance
 - **Modern UI/UX:** Clean, responsive interface styled with Tailwind CSS.
 - **Type-Safe Architecture:** Built with TypeScript for reliability and maintainability.
 - **Fast Performance:** Powered by React and TanStack Start for smooth navigation and rendering.
+- **Mobile Responsive:** Powered by Vite, TanStack and rendering.
 
 ## 🛠️ Tech Stack
 
