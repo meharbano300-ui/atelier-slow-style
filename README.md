@@ -2,12 +2,25 @@
 
 # Atelier Slow Style
 
+ main
 **Timeless Dresses • Handcrafted Jewellery • Artisanal Footwear**
+
+- **Modern UI/UX:** Clean, responsive interface styled with Tailwind CSS.
+- **Type-Safe Architecture:** Built with TypeScript for reliability and maintainability.
+- **Fast Performance:** Powered by React and TanStack Start for smooth navigation and rendering.
+- **Mobile Responsive:** Powered by Vite, TanStack and rendering.
+main
 
 A refined, slow-fashion e-commerce web application built for effortless browsing, editorial storytelling, and responsive shopping across every device.
 </div>
 
+ main
 ---
+=======
+- **Framework:** TanStack Start / React
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS / BootStrap
+ main
 
 ## Visual Lookbook
 
@@ -50,6 +63,7 @@ A refined, slow-fashion e-commerce web application built for effortless browsing
   </table>
 </div>
 
+ main
 ---
 
 ## 1. Overview
@@ -101,3 +115,9 @@ Public-Repo-atelier-slow-style/
 │   └── utils/            # Helper functions and product data types
 ├── package.json          # Project dependencies and scripts
 └── tsconfig.json         # TypeScript compiler configuration
+=======
+1. **Clone the repository:**
+   ```sh
+   git clone https://github.com/meharbano700-cmd/Public-Repo-atelier-slow-style
+   cd atelier-slow-style project
+main
