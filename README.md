@@ -5,7 +5,6 @@
 **Timeless Dresses • Handcrafted Jewellery • Artisanal Footwear**
 
 A refined, slow-fashion e-commerce web application built for effortless browsing, editorial storytelling, and responsive shopping across every device.
-
 </div>
 
 ---
